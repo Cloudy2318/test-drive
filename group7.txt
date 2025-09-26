@@ -1,0 +1,17 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset=utf-8>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> Reporting </TITLE>
+        <link href="layout.css" rel="stylesheet" type="text/css" />
+    </head>
+    <body>
+
+        <H1><CENTER><b>Hello we are Group 7</b></H1>
+
+    </body>
+</html>
+
+
+
